@@ -1,0 +1,30 @@
+{
+  "api_key": "ENTER YOUR API KEY HERE",
+  "companies": [
+    {
+      "name": "", #Put Company Name here
+      "file": ""  #Put file name here
+    },
+    {
+      "name": "",
+      "file": ""
+    },
+    {
+      "name": "",
+      "file": ""
+    },
+    {
+      "name": "",
+      "file": ""
+    },
+    {
+      "name": "",
+      "file": ""
+    },
+    {
+      "name": "",
+      "file": ""
+    }
+  ],
+  "data_directory": "data/private/" # All .md files of company will be placed
+}
